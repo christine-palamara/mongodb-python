@@ -24,5 +24,6 @@
         ".vscode/": true,
         ".gitignore": true
     },
-    "workbench.secondarySideBar.defaultVisibility": "hidden"
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "python.terminal.useEnvFile": true
 }
