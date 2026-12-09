@@ -10,7 +10,7 @@ db = os.getenv("DB_NAME")
 coll = os.getenv("COLLECTION_NAME")
 
 print(f"Database: {db}")
-print(f"Collection: {coll}").  
+print(f"Collection: {coll}")
 
 client = None
 
